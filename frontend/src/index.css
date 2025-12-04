@@ -1,0 +1,57 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #222;
+  color: white;
+}
+button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin: 10px;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #555;
+}
+input {
+  padding: 10px;
+  font-size: 1.2rem;
+  margin: 10px;
+  border-radius: 5px;
+  border: 1px solid #555;
+}
+.container {
+  text-align: center;
+  background: #333;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  min-width: 300px;
+}
+.role {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 20px;
+}
+.imposter {
+  color: #ff4444;
+}
+.innocent {
+  color: #44ff44;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  padding: 5px;
+  font-size: 1.1rem;
+}
